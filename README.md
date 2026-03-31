@@ -16,7 +16,7 @@ As AI becomes a standard creative tool, the ability to prove contribution and in
 Concept stage (research + creative proof artifacts).
 
 ## Author
-Kadiri Aweni  
+Kadiri Aweni (https://x.com/boogie_cm)
 Web3 researcher and creator focused on integrity, reputation, and ecosystem analysis.
 
 ## Status
